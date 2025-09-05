@@ -1,0 +1,52 @@
+{
+  "name": "health-wellness-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Health & Wellness App",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
+    "build": "node init && echo 'Build script placeholder'",
+    "test": "jest",
+    "migrate": "node src/scripts/migrate.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "keywords": [
+    "health",
+    "wellness",
+    "api",
+    "express",
+    "postgresql"
+  ],
+  "author": "Health & Wellness Team",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "pg-pool": "^3.6.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "express-rate-limit": "^6.10.0",
+    "express-validator": "^7.0.1",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0",
+    "multer": "^1.4.5-lts.1",
+    "joi": "^17.9.2",
+    "winston": "^3.10.0",
+    "compression": "^1.7.4",
+    "express-slow-down": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.2",
+    "supertest": "^6.3.3",
+    "eslint": "^8.45.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,107 @@
+/* Global Styles for Health & Wellness App */
+
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+}
+
+/* Fix for extra left margin issue */
+.css-ogqub9 {
+  margin-left: 0 !important;
+}
+
+/* Material-UI Layout Fixes */
+.MuiDrawer-paper {
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* Main Content Area */
+.main-content {
+  padding: 0;
+  margin: 0;
+}
+
+/* Responsive Layout Adjustments */
+@media (max-width: 768px) {
+  .mobile-adjust {
+    padding: 16px !important;
+  }
+}
+
+/* Health Metrics Cards */
+.health-metric-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.health-metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Risk Assessment Colors */
+.risk-low {
+  color: #4caf50;
+  background-color: #e8f5e8;
+}
+
+.risk-borderline {
+  color: #ff9800;
+  background-color: #fff3e0;
+}
+
+.risk-intermediate {
+  color: #ff5722;
+  background-color: #fce4ec;
+}
+
+.risk-high {
+  color: #f44336;
+  background-color: #ffebee;
+}
+
+/* Form Styling */
+.form-section {
+  margin-bottom: 24px;
+}
+
+.form-section:last-child {
+  margin-bottom: 0;
+}
+
+/* Loading States */
+.loading-skeleton {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-friendly {
+    background: white !important;
+    color: black !important;
+  }
+}
